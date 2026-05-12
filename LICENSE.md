@@ -1,4 +1,4 @@
-#  
+#  bedwars no-ban Scripts offers the most advanced bedwars Script, with one-hit kill and infinite resources. Perfect for dominating any match.
 
 
 
